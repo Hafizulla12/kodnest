@@ -1,0 +1,71 @@
+.container {
+    display: grid;
+    height: 94vh;
+    grid-template-columns: 30% 70%;
+    grid-template-rows: 15% 10% 90% 35%;
+    column-gap: 10px;
+    row-gap: 10px;
+}
+
+.logo {
+    background-color: #2c7be5;
+    color: white;
+    grid-column-start: 1;
+    grid-column-end: 3;
+    margin-right: 30px;
+    width: 100%;
+   text-align: center;
+}
+
+
+.link {
+    background-color: lightblue;
+     grid-column-start: 1;
+    grid-column-end: 3;
+
+}
+
+.sidebar {
+    background-color: lightgreen;
+}
+
+.content {
+    background-color: lightpink;
+  
+}
+.content img {
+    width: 400px;
+    height:300px;
+    border-radius: 30px;
+    border: 2px solid black;
+}
+
+.Ads {
+    background-color: lightgray;
+}
+.Ads iframe {
+    width: 100%;
+    height: 215px;
+}
+
+.footer {
+    background-color: lightcoral;
+    text-align: center;
+}
+.footer div {
+    font-size: 30px;
+   margin-top: 50px;
+    justify-content: center;
+    align-content: center;
+}
+/* 
+.container > div {
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+ */
+
